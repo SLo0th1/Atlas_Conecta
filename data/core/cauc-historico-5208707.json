@@ -195,6 +195,41 @@
    "situacao_anterior": null,
    "situacao_nova": "sem_informacao",
    "validade": null
+  },
+  {
+   "data_referencia": "01/01/2027",
+   "item": "1.1",
+   "situacao_anterior": "indisponivel",
+   "situacao_nova": "regular",
+   "validade": "2027-01-15"
+  },
+  {
+   "data_referencia": "01/01/2027",
+   "item": "3.4.2",
+   "situacao_anterior": "regular",
+   "situacao_nova": "indisponivel",
+   "validade": null
+  },
+  {
+   "data_referencia": "01/01/2027",
+   "item": "3.5",
+   "situacao_anterior": "regular",
+   "situacao_nova": "indisponivel",
+   "validade": null
+  },
+  {
+   "data_referencia": "01/01/2027",
+   "item": "3.7",
+   "situacao_anterior": "regular",
+   "situacao_nova": "indisponivel",
+   "validade": null
+  },
+  {
+   "data_referencia": "01/01/2027",
+   "item": "4.2",
+   "situacao_anterior": "regular",
+   "situacao_nova": "pendente",
+   "validade": null
   }
  ]
 }
